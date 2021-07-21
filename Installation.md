@@ -5,7 +5,16 @@ Before all, please ensure that your server environment (device) contains all the
 - A database server (optional)
 
 # Installation
-Installing OptEcoPrime is really easy and fast, you just need to download the newest version (or version that is compatible with your Bukkit server). After downloaded, put it into your /plugins folder, and then start your server. Boom, it is done.
+Installing OptEcoPrime is really easy and fast, you just need to download the newest version (or version that is compatible with your Bukkit server). After downloaded, put it into your `/plugins` folder, and then start your server. Boom, it is done.
+
+Basically, OptEcoPrime using SQLite to store users, transactions,... data. You do not need to set up anything. By default, your storage file located in `/plugins/OptEcoPrime/data.sqlite`. In order to change your file name, you can visit `/plugins/Settings/Config.yml` and edit this section:
+```yaml
+Database:
+  SQLite: 
+    # A SQLite file name that contains data
+    FileName: data.sqlite
+
+```
 
 # Databases
 OptEcoPrime provides lots of things for you to persistently store your data via a database system. Currently, when you start your server by default, your data from OptEcoPrime are containing in SQLite, one of the most popular database systems without setup many things. However, we are supporting many database systems. Let's take a look ahead for the supported database list (click to see how to set it up).
@@ -19,7 +28,7 @@ OptEcoPrime provides lots of things for you to persistently store your data via 
 CREATE DATABASE `optecoprime`;
 ```
 
-- **Step 2**: To set up locally, open /plugins/OptEcoPrime/Settings/Config.yml and change those lines to
+- **Step 2**: To set up locally, open `/plugins/OptEcoPrime/Settings/Config.yml` and change those lines to
 
 ```yaml
 Database: 
