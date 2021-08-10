@@ -51,3 +51,19 @@ Database:
 Which username and password is your credential. You can also change your host and port for a cross-server connection. If you have a different database (not using **step 1**), you will need to change your Database name as the same as current your database name.
 
 Once you are done, start your server and enjoy. Whether you need any support, create a new issues ticket right away.
+## Set up with MongoDB
+I admit that MongoDB is very crazy, and wonderful too. Thus OptEcoPrime decides to support MongoDB with a few setups.
+
+Enabling your MongoDB server and set your Settings.yml section to `DatabaseType: mongodb`. Then, start your server. Whether you have any authentication, visit the `MongoDB` section.
+
+With a few configurations in a section as follow, you can definitely connect to MongoDB. Whether your MongoDB server has a credential, try to change the `URI` [to this schema](https://docs.mongodb.com/manual/reference/connection-string/).
+```yaml
+MongoDB: 
+  # A mongodb server uri to connect to database
+  URI: mongodb://localhost:27017/
+  # A mongodb server database name
+  Database: optecoprime
+  Collection: 
+    # A name of users collection
+    User: users
+```
