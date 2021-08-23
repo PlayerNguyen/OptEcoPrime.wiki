@@ -1,3 +1,4 @@
+# Import plugin
 ## Maven
 Add the JitPack repository to your build file
 ```xml
@@ -34,4 +35,5 @@ dependencies {
     implementation 'com.github.PlayerNguyen:OptEcoPrime:1.0.0'
 }
 ```
-## Example code
+# Example code
+Take a look at [Javadoc](https://playernguyen.github.io/OptEcoPrime/) and find OptEcoAPI, which class you can literally use as API class. 
