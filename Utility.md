@@ -16,6 +16,7 @@ If your storage type is SQLite, please follow those steps
 - Step 3: Switch to console, then type a command `/p prime sqlite {Accounts}` which account is configured table account in `Step 1`. 
 
 In this case, I use `/p prime sqlite opteco`. It will take a while for OptEcoPrime to process. Whenever succeeded, you will see a message. 
+
 ![](https://i.ibb.co/FH1L2SX/A-nh-chu-p-Ma-n-hi-nh-2021-08-24-lu-c-11-59-24.png)
 
 ## MySQL
