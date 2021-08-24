@@ -13,11 +13,13 @@ If your storage type is SQLite, please follow those steps
 
 ![](https://i.ibb.co/zbtR8Th/A-nh-chu-p-Ma-n-hi-nh-2021-08-24-lu-c-11-28-24.png)
 
-- Step 3: Switch to console, then type a command `/p prime sqlite {Accounts}` which account is configured table account in `Step 1`. 
+- Step 3: Switch to console, then type a command `/p prime sqlite {Accounts}` which is configured in `Step 1`. 
 
 In this case, I use `/p prime sqlite opteco`. It will take a while for OptEcoPrime to process. Whenever succeeded, you will see a message. 
 
 ![](https://i.ibb.co/FH1L2SX/A-nh-chu-p-Ma-n-hi-nh-2021-08-24-lu-c-11-59-24.png)
+
+**Remember to turn off Debug mode **
 
 ## MySQL
 With MySQL, it is better to rename your table as the same as configured table name in Setting/Setting.yml.
