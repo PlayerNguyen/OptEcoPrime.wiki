@@ -1,3 +1,6 @@
+# Introduction
+OptEcoPrime is a great point system with many things. However, there will be greater if you have more guidance for a plugin. Hence, with this Wiki, you will easily find your help.
+
 # Navigation
 - **[Installation & Setup](https://github.com/PlayerNguyen/OptEcoPrime/wiki/Installation)**
   - [Set up with SQLite](https://github.com/PlayerNguyen/OptEcoPrime/wiki/Installation#installation)
