@@ -2,11 +2,11 @@
 OptEcoPrime supports [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/), which returns data whenever call a string.
 All placeholders have a schema `%optecoprime_{placeholders}%` and hence there is a list of placeholders.
 
-### `%optechoprime_balance%`
+### `%optecoprime_balance%`
 - Returns a current balance of players **WITHOUT CURRENCY**
 - _For example, player admin has 10 points, which means return 10_
 
-### `%optechoprime_currency_symbol%`
+### `%optecoprime_currency_symbol%`
 - Returns a configured currency symbol in Settings.yml
 
 ### `%optecoprime_leaderboard_{index}_{option}%`
